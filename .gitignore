@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+.DS_Store
+.vscode/
+.idea/
+.claude/
+EXIST 2026 Memes Dataset/
+evaluation/
+outputs/
+models/
+*.safetensors
+*.bin
